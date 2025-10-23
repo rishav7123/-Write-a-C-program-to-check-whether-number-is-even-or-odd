@@ -1,0 +1,1 @@
+# -Write-a-C-program-to-check-whether-number-is-even-or-odd
